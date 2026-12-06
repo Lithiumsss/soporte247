@@ -13,6 +13,7 @@ OWNER = "Lithiumsss"
 # Lista de tus repositorios configurados
 REPOS = [
     "LITHIUMS1"
+    "LITHIUMS2"
 ]
 WORKFLOW_FILE = "run.yml"
 
